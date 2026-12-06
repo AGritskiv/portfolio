@@ -1,193 +1,127 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Портфолио веб-разработчика — проекты, навыки, контакты" />
-  <title>Портфолио | Веб-разработчик</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrey Gritskiv — Full-Stack .NET & AI/ML Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <!-- Шапка сайта -->
-  <header class="header">
-    <div class="container header__inner">
-      <a href="#hero" class="logo">Моё<span>Портфолио</span></a>
-
-      <div class="header__controls">
-        <!-- Переключатель языка -->
-        <div class="lang-switch" role="group" aria-label="Language / Язык">
-          <button type="button" class="lang-btn is-active" data-lang="ru" aria-pressed="true">RU</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+<body class="bg-slate-950 text-slate-100 antialiased">
+    <nav class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-bold text-lg flex items-center space-x-2">
+                <span class="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center text-white text-sm">AG</span>
+                <span>Andrey Gritskiv</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm text-slate-300">
+                <a href="#projects" class="hover:text-white">Projects</a>
+                <a href="#certifications" class="hover:text-white">Certifications</a>
+                <a href="#stack" class="hover:text-white">Tech Stack</a>
+            </div>
+            <a href="https://github.com/AGritskiv" target="_blank" class="text-sm bg-slate-800 hover:bg-slate-700 border border-slate-700 px-4 py-2 rounded-lg font-medium">GitHub Profile</a>
         </div>
+    </nav>
 
-        <!-- Бургер для мобильных -->
-        <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
-          <span class="nav-toggle__bar"></span>
-          <span class="nav-toggle__bar"></span>
-          <span class="nav-toggle__bar"></span>
-        </button>
-      </div>
-
-      <nav class="nav" id="mainNav">
-        <ul class="nav__list">
-          <li><a href="#about" class="nav__link" data-ru="Обо мне" data-en="About">Обо мне</a></li>
-          <li><a href="#skills" class="nav__link" data-ru="Навыки" data-en="Skills">Навыки</a></li>
-          <li><a href="#projects" class="nav__link" data-ru="Проекты" data-en="Projects">Проекты</a></li>
-          <li><a href="#contact" class="nav__link" data-ru="Контакты" data-en="Contact">Контакты</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <!-- Главный экран -->
-    <section class="hero" id="hero">
-      <div class="container hero__inner">
-        <div class="hero__text">
-          <h1 class="hero__title">
-            <span data-ru="Привет, я" data-en="Hi, I'm">Привет, я</span>
-            <span class="accent" data-ru="Андрей" data-en="Andrey">Андрей</span>
-          </h1>
-          <p class="hero__subtitle"
-             data-ru="Начинающий веб-разработчик. Создаю адаптивные и интерактивные сайты на HTML, CSS и JavaScript."
-             data-en="Junior web developer. I build responsive and interactive websites with HTML, CSS and JavaScript.">
-            Начинающий веб-разработчик. Создаю адаптивные и интерактивные сайты на HTML, CSS и JavaScript.
-          </p>
-          <div class="hero__buttons">
-            <a href="#projects" class="btn btn--primary" data-ru="Смотреть проекты" data-en="View projects">Смотреть проекты</a>
-            <a href="#contact" class="btn btn--outline" data-ru="Связаться" data-en="Get in touch">Связаться</a>
-          </div>
+    <header class="max-w-6xl mx-auto px-6 pt-20 pb-20">
+        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-950/60 border border-blue-800/70 text-blue-300 text-xs font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Open to Opportunities &bull; Amsterdam, Netherlands</span>
         </div>
-        <div class="hero__image">
-          <img src="avatar.jpg" alt="Фотография Андрея, веб-разработчика" width="320" height="320" />
-        </div>
-      </div>
-    </section>
-
-    <!-- Обо мне -->
-    <section class="section" id="about">
-      <div class="container">
-        <h2 class="section__title" data-ru="Обо мне" data-en="About me">Обо мне</h2>
-        <p class="section__lead"
-           data-ru="Я учусь веб-разработке и создаю проекты с использованием современных технологий. Мне нравится превращать идеи в работающие интерфейсы, заботиться о доступности и адаптивности."
-           data-en="I'm learning web development and building projects with modern technologies. I enjoy turning ideas into working interfaces and care about accessibility and responsiveness.">
-          Я учусь веб-разработке и создаю проекты с использованием современных технологий. Мне нравится превращать идеи в работающие интерфейсы, заботиться о доступности и адаптивности.
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+            Full-Stack <span class="text-blue-500">.NET</span> &amp; <span class="text-indigo-400">AI/ML</span> Engineer
+        </h1>
+        <p class="text-lg md:text-xl text-slate-400 max-w-3xl leading-relaxed mb-10">
+            I design and build production-grade enterprise microservices, RAG document intelligence pipelines, real-time WebSocket applications, and cloud-native ML systems combining <strong>.NET 8 (Clean Architecture)</strong> and <strong>Python</strong>.
         </p>
-        <ul class="about__list">
-          <li data-ru="✅ Опыт создания адаптивных лендингов" data-en="✅ Experience building responsive landing pages">✅ Опыт создания адаптивных лендингов</li>
-          <li data-ru="✅ Работа с Flexbox и CSS Grid" data-en="✅ Working with Flexbox and CSS Grid">✅ Работа с Flexbox и CSS Grid</li>
-          <li data-ru="✅ Интерактивность на чистом JavaScript" data-en="✅ Interactivity with vanilla JavaScript">✅ Интерактивность на чистом JavaScript</li>
-          <li data-ru="✅ Использование Git и GitHub" data-en="✅ Using Git and GitHub">✅ Использование Git и GitHub</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Навыки -->
-    <section class="section section--alt" id="skills">
-      <div class="container">
-        <h2 class="section__title" data-ru="Навыки" data-en="Skills">Навыки</h2>
-        <div class="skills">
-          <article class="skill-card">
-            <h3>HTML5</h3>
-            <p data-ru="Семантическая верстка, доступность, формы." data-en="Semantic markup, accessibility, forms.">Семантическая верстка, доступность, формы.</p>
-          </article>
-          <article class="skill-card">
-            <h3>CSS3</h3>
-            <p data-ru="Flexbox, Grid, адаптивность, анимации." data-en="Flexbox, Grid, responsiveness, animations.">Flexbox, Grid, адаптивность, анимации.</p>
-          </article>
-          <article class="skill-card">
-            <h3>JavaScript</h3>
-            <p data-ru="DOM, события, fetch, async/await." data-en="DOM, events, fetch, async/await.">DOM, события, fetch, async/await.</p>
-          </article>
-          <article class="skill-card">
-            <h3>Git &amp; GitHub</h3>
-            <p data-ru="Ветки, коммиты, пулл-реквесты, GitHub Pages." data-en="Branches, commits, pull requests, GitHub Pages.">Ветки, коммиты, пулл-реквесты, GitHub Pages.</p>
-          </article>
+        <div class="flex flex-wrap gap-4">
+            <a href="#projects" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3.5 rounded-xl">Explore Flagship Projects</a>
+            <a href="#certifications" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-6 py-3.5 rounded-xl">View 7 Certifications</a>
         </div>
-      </div>
-    </section>
+    </header>
 
-    <!-- Проекты -->
-    <section class="section" id="projects">
-      <div class="container">
-        <h2 class="section__title" data-ru="Проекты" data-en="Projects">Проекты</h2>
-        <div class="projects">
-          <article class="project-card">
-            <img src="project1.jpg" alt="Скриншот проекта Лендинг кофейни" width="400" height="250" />
-            <div class="project-card__body">
-              <h3 data-ru="Лендинг кофейни" data-en="Coffee shop landing">Лендинг кофейни</h3>
-              <p data-ru="Адаптивная страница с меню и формой заказа." data-en="Responsive page with menu and order form.">Адаптивная страница с меню и формой заказа.</p>
-              <a href="#" class="btn btn--small" data-ru="Открыть" data-en="Open">Открыть</a>
-            </div>
-          </article>
-          <article class="project-card">
-            <img src="project2.jpg" alt="Скриншот проекта To-Do приложение" width="400" height="250" />
-            <div class="project-card__body">
-              <h3 data-ru="To-Do приложение" data-en="To-Do app">To-Do приложение</h3>
-              <p data-ru="Список задач с сохранением в localStorage." data-en="Task list with localStorage persistence.">Список задач с сохранением в localStorage.</p>
-              <a href="#" class="btn btn--small" data-ru="Открыть" data-en="Open">Открыть</a>
-            </div>
-          </article>
-          <article class="project-card">
-            <img src="project3.jpg" alt="Скриншот проекта Погодное приложение" width="400" height="250" />
-            <div class="project-card__body">
-              <h3 data-ru="Погодное приложение" data-en="Weather app">Погодное приложение</h3>
-              <p data-ru="Загрузка данных через API с помощью fetch." data-en="Fetching data from an API using fetch.">Загрузка данных через API с помощью fetch.</p>
-              <a href="#" class="btn btn--small" data-ru="Открыть" data-en="Open">Открыть</a>
-            </div>
-          </article>
+    <section id="projects" class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-900">
+        <h2 class="text-3xl font-bold mb-2">Flagship Engineering Projects</h2>
+        <p class="text-slate-400 mb-10">End-to-end systems built with Clean Architecture, AI/LLM pipelines, OWASP security, and Docker.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <article class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-start mb-3"><span class="text-xs font-semibold uppercase text-blue-400">Enterprise RAG &amp; Microservices</span><span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300">.NET 8 + Python</span></div>
+                    <h3 class="text-xl font-bold mb-2">SmartDocs AI</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Document intelligence platform enabling secure upload of PDF/TXT files, vector indexing via HuggingFace embeddings and ChromaDB, and context-aware Q&amp;A powered by DeepSeek LLM.</p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5"><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">Clean Architecture</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">FastAPI</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">LangChain</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">ChromaDB</span></div>
+                    <a href="https://github.com/AGritskiv/SmartDocs-AI" target="_blank" class="text-sm font-semibold text-blue-400 hover:text-blue-300">View Source Code &amp; Architecture &rarr;</a>
+                </div>
+            </article>
+
+            <article class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-start mb-3"><span class="text-xs font-semibold uppercase text-indigo-400">Real-Time Web &amp; AI Triage</span><span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300">SignalR + LLM</span></div>
+                    <h3 class="text-xl font-bold mb-2">SupportFlow AI</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Real-time HelpDesk platform with bidirectional SignalR WebSockets, role-based access (Client/Agent), and automated structured JSON ticket classification.</p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5"><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">SignalR</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">PostgreSQL</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">RBAC / JWT</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">FastAPI</span></div>
+                    <a href="https://github.com/AGritskiv/SupportFlow-AI" target="_blank" class="text-sm font-semibold text-indigo-400 hover:text-indigo-300">View Source Code &amp; Architecture &rarr;</a>
+                </div>
+            </article>
+
+            <article class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-start mb-3"><span class="text-xs font-semibold uppercase text-emerald-400">Application Security &amp; OWASP</span><span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300">ASP.NET Core 8</span></div>
+                    <h3 class="text-xl font-bold mb-2">SafeVault Security Capstone</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Hardened Web API implementing defense-in-depth protections against SQL Injection, XSS, and Broken Access Control with BCrypt hashing and NUnit security tests.</p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5"><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">OWASP Top 10</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">BCrypt</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">JWT Auth</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">NUnit</span></div>
+                    <a href="https://github.com/AGritskiv/SafeVault-Security-Capstone" target="_blank" class="text-sm font-semibold text-emerald-400 hover:text-emerald-300">View Source Code &rarr;</a>
+                </div>
+            </article>
+
+            <article class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-start mb-3"><span class="text-xs font-semibold uppercase text-cyan-400">Full-Stack Blazor &amp; Caching</span><span class="text-xs px-2.5 py-1 rounded bg-slate-800 text-slate-300">Blazor WASM</span></div>
+                    <h3 class="text-xl font-bold mb-2">InventoryHub Dashboard</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Full-stack inventory management SPa connecting a Blazor WebAssembly client with an ASP.NET Core Minimal API, featuring two-tier caching (IMemoryCache).</p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 text-xs text-slate-300 mb-5"><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">Blazor WASM</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">Minimal API</span><span class="px-2.5 py-1 bg-slate-950 rounded-md border border-slate-800">IMemoryCache</span></div>
+                    <a href="https://github.com/AGritskiv/InventoryHub" target="_blank" class="text-sm font-semibold text-cyan-400 hover:text-cyan-300">View Source Code &rarr;</a>
+                </div>
+            </article>
         </div>
-      </div>
     </section>
 
-    <!-- Контакты -->
-    <section class="section section--alt" id="contact">
-      <div class="container">
-        <h2 class="section__title" data-ru="Контакты" data-en="Contact">Контакты</h2>
-        <p class="section__lead"
-           data-ru="Напишите мне — я открыт к предложениям и сотрудничеству."
-           data-en="Write to me — I'm open to offers and collaboration.">
-          Напишите мне — я открыт к предложениям и сотрудничеству.
-        </p>
-
-        <form class="contact-form" id="contactForm" novalidate>
-          <div class="form-group">
-            <label for="name" data-ru="Ваше имя" data-en="Your name">Ваше имя</label>
-            <input type="text" id="name" name="name" placeholder="Иван Иванов" required />
-            <span class="form-error" data-error-for="name"></span>
-          </div>
-
-          <div class="form-group">
-            <label for="email" data-ru="Email" data-en="Email">Email</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com" required />
-            <span class="form-error" data-error-for="email"></span>
-          </div>
-
-          <div class="form-group">
-            <label for="message" data-ru="Сообщение" data-en="Message">Сообщение</label>
-            <textarea id="message" name="message" rows="5" placeholder="Ваше сообщение..." required></textarea>
-            <span class="form-error" data-error-for="message"></span>
-          </div>
-
-          <button type="submit" class="btn btn--primary" data-ru="Отправить" data-en="Send">Отправить</button>
-          <p class="form-success" id="formSuccess" role="status"></p>
-        </form>
-      </div>
+    <section id="certifications" class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-900">
+        <h2 class="text-3xl font-bold mb-2">Verified Specializations &amp; Certifications</h2>
+        <p class="text-slate-400 mb-10">Multi-course engineering credentials across Cloud ML, Full-Stack .NET, Enterprise AI, and Industrial Automation.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="bg-slate-900/50 border border-slate-800 rounded-xl p-5"><div class="text-xs font-bold text-amber-400 uppercase mb-1">Amazon Web Services (AWS)</div><h3 class="font-bold text-base mb-1">AWS ML Engineer Associate</h3><p class="text-xs text-slate-400">19-Course Specialization &bull; SageMaker, MLOps, Model Monitoring &amp; Data Pipelines</p></div>
+            <div class="bg-slate-900/50 border border-slate-800 rounded-xl p-5"><div class="text-xs font-bold text-blue-400 uppercase mb-1">Microsoft</div><h3 class="font-bold text-base mb-1">Microsoft Full-Stack Developer</h3><p class="text-xs text-slate-400">12-Course Specialization &bull; C#, .NET 8, Blazor, Web API, SQL, DevOps &amp; Security</p></div>
+            <div class="bg-slate-900/50 border border-slate-800 rounded-xl p-5"><div class="text-xs font-bold text-indigo-400 uppercase mb-1">IBM</div><h3 class="font-bold text-base mb-1">IBM AI Engineering</h3><p class="text-xs text-slate-400">13-Course Specialization &bull; Deep Learning, PyTorch, Keras, Transformers &amp; RAG</p></div>
+            <div class="bg-slate-900/50 border border-slate-800 rounded-xl p-5"><div class="text-xs font-bold text-cyan-400 uppercase mb-1">Microsoft</div><h3 class="font-bold text-base mb-1">Microsoft Azure AI in Healthcare</h3><p class="text-xs text-slate-400">4-Course Specialization &bull; Clinical AI, Data Privacy, De-identification &amp; Compliance</p></div>
+            <div class="bg-slate-900/50 border border-slate-800 rounded-xl p-5"><div class="text-xs font-bold text-sky-400 uppercase mb-1">IBM</div><h3 class="font-bold text-base mb-1">IBM IT Support</h3><p class="text-xs text-slate-400">9-Course Specialization &bull; Systems Troubleshooting, Networking, Cloud &amp; Security</p></div>
+            <div class="bg-slate-900/50 border border-slate-800 rounded-xl p-5"><div class="text-xs font-bold text-emerald-400 uppercase mb-1">University of Michigan</div><h3 class="font-bold text-base mb-1">Python for Everyboddy</h3><p class="text-xs text-slate-400">5-Course Specialization &bull; Python Data Structures, REST APIs, Databases &amp; ETL</p></div>
+            <div class="bg-slate-900/50 border border-slate-800 rounded-xl p-5 md:col-span-2 lg:col-span-3"><div class="text-xs font-bold text-orange-400 uppercase mb-1">Industrial Automation &amp; IIoT</div><h3 class="font-bold text-base mb-1">Learn PLC and HMI from Scratch (Siemens TIA Portal)</h3><p class="text-xs text-slate-400">3-Course Track &bull; Industrial Control Systems, Ladder Logic, HMI Visualization &amp; Sensor Telemetry</p></div>
+        </div>
     </section>
-  </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p>© <span id="year"></span> <span data-ru="Андрей Грицкив. Все права защищены." data-en="Andrey Gritskiv. All rights reserved.">Андрей Грицкив. Все права защищены.</span></p>
-      <ul class="social">
-        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
-      </ul>
-    </div>
-  </footer>
+    <section id="stack" class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-900">
+        <h2 class="text-3xl font-bold mb-10">Core Technical Stack</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-sm">
+            <div class="bg-slate-900/40 border border-slate-800/80 rounded-xl p-5"><h3 class="font-bold text-blue-400 mb-3">.NET &amp; Backend</h3><ul class="space-y-2 text-slate-300"><li>C# / .NET 8</li><li>ASP.NET Core WebAPI</li><li>SignalR (WebSockets)</li><li>Blazor WebAssembly</li><li>EF Core &amp; Clean Architecture</li></ul></div>
+            <div class="bg-slate-900/40 border border-slate-800/80 rounded-xl p-5"><h3 class="font-bold text-indigo-400 mb-3">AI &amp; Machine Learning</h3><ul class="space-y-2 text-slate-300"><li>Python 3.12 / FastAPI</li><li>LangChain &amp; RAG Pipelines</li><li>ChromaDB Vector Store</li><li>PyTorch &amp; Scikit-Learn</li><li>MLOps &amp; Drift Monitoring</li></ul></div>
+            <div class="bg-slate-900/40 border border-slate-800/80 rounded-xl p-5"><h3 class="font-bold text-emerald-400 mb-3">Data &amp; DevOps</h3><ul class="space-y-2 text-slate-300"><li>PostgreSQL &amp; SQLite</li><li>Docker &amp; Docker Compose</li><li>Git &amp; GitHub Actions</li><li>Serilog Structured Logging</li><li>JWT &amp; RBAC Security</li></ul></div>
+            <div class="bg-slate-900/40 border border-slate-800/80 rounded-xl p-5"><h3 class="font-bold text-amber-400 mb-3">Cloud &amp; Industrial</h3><ul class="space-y-2 text-slate-300"><li>AWS (SageMaker, S3, Glue)</li><li>Microsoft Azure AI</li><li>Siemens PLC &amp; HMI</li><li>IIoT Telemetry Systems</li></ul></div>
+        </div>
+    </section>
 
-  <button class="back-to-top" id="backToTop" aria-label="Наверх / Back to top">↑</button>
-
-  <script src="script.js"></script>
+    <footer class="border-t border-slate-900 bg-slate-950 py-10 mt-10">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-sm text-slate-400">Andrey Gritskiv &bull; Full-Stack .NET &amp; AI/ML Engineer &bull; Amsterdam, Netherlands</div>
+            <a href="https://github.com/AGritskiv" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium px-5 py-2.5 rounded-lg">GitHub (@AGritskiv)</a>
+        </div>
+    </footer>
 </body>
 </html>
